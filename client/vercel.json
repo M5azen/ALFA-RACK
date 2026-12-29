@@ -1,0 +1,137 @@
+{
+ "$schema": "https://openapi.vercel.sh/vercel.json",
+ "framework": null,
+ "cleanUrls": true,
+ "trailingSlash": false,
+ "redirects": [
+  {
+   "source": "/html/heavyDuty.html",
+   "destination": "/heavy-duty-racks",
+   "statusCode": 301
+  },
+  {
+   "source": "/html/mediumDuty.html",
+   "destination": "/medium-duty-racks",
+   "statusCode": 301
+  },
+  {
+   "source": "/html/lightDuty.html",
+   "destination": "/light-duty-shelves",
+   "statusCode": 301
+  },
+  {
+   "source": "/html/cantileverRacks.html",
+   "destination": "/cantilever-racks",
+   "statusCode": 301
+  },
+  {
+   "source": "/html/mobileStorage.html",
+   "destination": "/mobile-shelving",
+   "statusCode": 301
+  },
+  {
+   "source": "/html/storageBoxes.html",
+   "destination": "/storage-bins",
+   "statusCode": 301
+  },
+  {
+   "source": "/html/lockers.html",
+   "destination": "/metal-lockers",
+   "statusCode": 301
+  },
+  {
+   "source": "/html/storagePallets.html",
+   "destination": "/stacking-pallets",
+   "statusCode": 301
+  },
+  {
+   "source": "/html/stainlessChairs.html",
+   "destination": "/stainless-waiting-chairs",
+   "statusCode": 301
+  },
+  {
+   "source": "/index.html",
+   "destination": "/",
+   "statusCode": 301
+  },
+  {
+   "source": "/html/login.html",
+   "destination": "/",
+   "statusCode": 301
+  },
+  {
+   "source": "/html/editor.html",
+   "destination": "/",
+   "statusCode": 301
+  },
+  {
+   "source": "/html/heavyDuty",
+   "destination": "/heavy-duty-racks",
+   "statusCode": 301
+  },
+  {
+   "source": "/html/mediumDuty",
+   "destination": "/medium-duty-racks",
+   "statusCode": 301
+  },
+  {
+   "source": "/html/lightDuty",
+   "destination": "/light-duty-shelves",
+   "statusCode": 301
+  },
+  {
+   "source": "/html/cantileverRacks",
+   "destination": "/cantilever-racks",
+   "statusCode": 301
+  },
+  {
+   "source": "/html/mobileStorage",
+   "destination": "/mobile-shelving",
+   "statusCode": 301
+  },
+  {
+   "source": "/html/storageBoxes",
+   "destination": "/storage-bins",
+   "statusCode": 301
+  },
+  {
+   "source": "/html/lockers",
+   "destination": "/metal-lockers",
+   "statusCode": 301
+  },
+  {
+   "source": "/html/storagePallets",
+   "destination": "/stacking-pallets",
+   "statusCode": 301
+  },
+  {
+   "source": "/html/stainlessChairs",
+   "destination": "/stainless-waiting-chairs",
+   "statusCode": 301
+  }
+ ],
+ "headers": [
+  {
+   "source": "/(.*)\\.woff2",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=31536000, immutable"
+    }
+   ]
+  },
+  {
+   "source": "/(.*)",
+   "headers": [
+    {
+     "key": "X-Content-Type-Options",
+     "value": "nosniff"
+    },
+    {
+     "key": "Referrer-Policy",
+     "value": "strict-origin-when-cross-origin"
+    }
+   ]
+  }
+ ]
+}
